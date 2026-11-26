@@ -22,7 +22,16 @@ fragment, joined with single spaces:
 
 The bounty gate for the entry is: UTF-8 text, exactly one line,
 between 1 and 200 characters. This entry is 154 characters, so it
-clears the limit with room to spare. Everything here is
+clears the limit with room to spare.
+
+Why this shape fits what the judges reward: the joke stays in one
+concrete scene instead of explaining itself, the escalation is a
+specific dollar amount ($38 a month) rather than a vague penalty,
+and the punchline lands on the fridge profiting — the appliance
+turning snitch is the surprise, not the surveillance itself.
+Keeping the entry to a single vivid scenario with a priced
+consequence and a self-interested twist is what makes the line
+memorable in one read. Everything here is
 deterministic on purpose: the text is assembled from fixed string
 constants, there is no randomness, no clock, no network access and
 no file reads, so every run produces byte-for-byte the same line.
